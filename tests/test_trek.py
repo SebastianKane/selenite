@@ -8,7 +8,7 @@ import sys
 
 import numpy as np
 
-sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "moontrek"))
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "selenite"))
 import trek  # noqa: E402
 
 FIX = os.path.join(os.path.dirname(__file__), "fixture-catalog.json")

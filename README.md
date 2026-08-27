@@ -1,11 +1,15 @@
-# moontrek
+# selenite
 
 **A small Python client for NASA Trek's Moon tile services, and the
 opening notes of a lunar boulder survey.**
 
+*Selenite: from the Greek* selēnitēs lithos, *"moon-stone" — the mineral
+the ancients named after Selene, believing it waxed and waned with her.
+This project reads stones by her light.*
+
 [NASA Trek](https://trek.nasa.gov) serves planetary basemaps — LRO
 imagery at 50 cm/px, stereo DEM products, derived hazard maps — as WMTS
-tile pyramids. `moontrek/trek.py` speaks just enough of the protocol to
+tile pyramids. `selenite/trek.py` speaks just enough of the protocol to
 be useful from a script:
 
 ```python
