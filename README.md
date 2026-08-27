@@ -39,15 +39,6 @@ encoded in the module so nobody rediscovers them.
 `hottest_cell` over the mission's rock-abundance layer — 50 cm/px LROC
 NAC imagery, fetched and stitched by this client.*
 
-## The survey question
-
-Can boulders be counted and outlined automatically? Our first measured
-answers — including where standard segmentation models fail and why —
-are in [docs/FINDINGS.md](docs/FINDINGS.md). Short version: nothing
-off-the-shelf reads this terrain; the road is a shadow-pairing proposal
-filter, human-certified regolith, and a lunar fine-tune, refereed by the
-mission's own abundance estimates.
-
 ## Install and test
 
 ```
